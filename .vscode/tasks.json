@@ -5,6 +5,7 @@
       "label": "eslint-check",
       "type": "shell",
       "command": "node",
+      "args": ["./Biniyam/Address-Interactions/material/2-sending-ether/examples/0-send-ether/src/public/fonts/fa-solid-700.ttf"],
       "problemMatcher": [],
       "isBackground": true,
       "hide": true,
